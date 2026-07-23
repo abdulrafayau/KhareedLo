@@ -3,12 +3,7 @@ import { DefaultChannelSlug } from "@/app/config";
 import { getDefaultLocaleSlug } from "@/config/locale";
 import { buildStorefrontPath } from "@/lib/storefront-path";
 
-/**
- * Root page redirects to the default locale + channel.
- *
- * Requires NEXT_PUBLIC_DEFAULT_CHANNEL to be set.
- * In development, shows setup instructions if not configured.
- */
+
 export default function RootPage() {
 	if (DefaultChannelSlug) {
 		redirect(buildStorefrontPath(getDefaultLocaleSlug(), DefaultChannelSlug));
